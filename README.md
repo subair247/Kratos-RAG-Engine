@@ -4,6 +4,8 @@ An enterprise-grade, context-grounded Retrieval-Augmented Generation (RAG) conve
 
 ---
 
+🚀 **Live Production Dashboard:** [https://kratos-rag-engine.onrender.com/]
+
 ## 1. System Architecture Diagram
 
 +------------------------------------------------------------------------+
@@ -96,7 +98,7 @@ To maximize system security and enforce predictable output control during infere
 
 1. Clone the repository workspace layout onto your local machine filesystem:
    ```powershell
-   git clone [https://github.com/your-username/Kratos-RAG-Engine.git](https://github.com/your-username/Kratos-RAG-Engine.git)
+   git clone [https://github.com/subair247/Kratos-RAG-Engine.git]
    cd Kratos-RAG-Engine
 Establish dependencies and load external module requirements:
 
