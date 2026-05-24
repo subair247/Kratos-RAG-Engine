@@ -1,0 +1,22 @@
+[
+  {
+    "document_title": "User Account Management and Password Resets",
+    "text": "To reset your account password, navigate to the main login portal and click on the 'Forgot Password' link. Enter your registered corporate email address. The system will dispatch a secure, single-use token verification link valid for 15 minutes. Click the link in the email, enter your new alphanumeric password matching the 12-character security policy, and press confirm to update your login credentials."
+  },
+  {
+    "document_title": "Account Profile Update Guidelines",
+    "text": "Users can modify their personal details, profile avatars, and multi-factor authentication (MFA) preferences directly from the Account Settings dashboard. To enable secondary MFA, navigate to Settings, select Security Preferences, scan the displayed QR code with an authenticator application, and input the generated 6-digit verification code to lock in the updates."
+  },
+  {
+    "document_title": "Infrastructure API Rate Limits",
+    "text": "The gateway infrastructure applies strict rate limit thresholds to prevent system exhaustion. Standard API access is restricted to 60 requests per minute per user session token. If a token exceeds this limit, the gateway intercepts the pipeline traffic and returns a Status 429 Too Many Requests response payload, restricting access for a cooldown window of 300 seconds."
+  },
+  {
+    "document_title": "Database Connection and Connection Pooling",
+    "text": "The core database engine utilizes optimized connection pooling to manage concurrent application states. The system pool scale maintains a minimum baseline configuration of 10 idle connections and caps maximum active parallel queries at 50 connections. Any incoming session request that arrives while the pool is completely saturated is placed into a priority queue with a maximum connection timeout threshold of 10 seconds before failing."
+  },
+  {
+    "document_title": "System Architecture Overview",
+    "text": "The Kratos engine architecture decouples the frontend client layout from the Python FastAPI execution layer using high-performance asynchronous endpoint routing. Document blocks are read from local storage matrices, cross-referenced with incoming user session identifiers, and formatted safely into application system prompts to provide context-aware, grounded responses without database drift."
+  }
+]

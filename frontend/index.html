@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Knowledge Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="application-container">
+        <header class="workspace-header">
+            <div class="brand-group">
+                <div class="status-dot-active"></div>
+                <h1>GenAI RAG Assistant</h1>
+            </div>
+            <button id="clear-session-btn" class="utility-button">Reset Thread</button>
+        </header>
+
+        <main id="chat-scroller" class="chat-viewport">
+            <div class="system-message">
+                <p>Knowledge base successfully connected. Ask me instructions regarding user accounts, password updates, or infrastructure rate limits.</p>
+            </div>
+        </main>
+
+        <footer class="interaction-tray">
+            <div id="loading-spinner" class="spinner-wrapper hidden">
+                <div class="spinner-element"></div>
+                <span>Querying document embeddings & synthesizing answer...</span>
+            </div>
+            <form id="query-form" class="input-form">
+                <input type="text" id="user-input" placeholder="Enter your knowledge base inquiry here..." autocomplete="off" required>
+                <button type="submit" id="submit-btn">Send Prompt</button>
+            </form>
+            <div id="telemetry-bar" class="metadata-telemetry">
+                <span>Active Session: <strong id="session-display">None</strong></span>
+                <span>Telemetry: <strong id="token-display">0</strong> tokens estimated</span>
+            </div>
+        </footer>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
